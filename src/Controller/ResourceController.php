@@ -477,6 +477,10 @@ class ResourceController extends BaseController
             // bootstrap 5 switches to ratio
             $html = str_replace('<div class="embed-responsive embed-responsive-16by9">', '<div class="ratio ratio-4x3">', $html);
             $html = str_replace('<div class="embed-responsive embed-responsive-4by3">', '<div class="ratio ratio-4x3">', $html);
+
+            // adjust .source-citation after closing of bpk-Bildagentur
+            $html = str_replace('For rights inquiries, please contact Art Resource at requests@artres.com (North America) or bpk-Bildagentur at kontakt@bpk-bildagentur.de (for all other countries).', '', $html);
+            $html = str_replace('Für Rechteanfragen kontaktieren Sie bitte die bpk-Bildagentur: kontakt@bpk-bildagentur.de oder Art Resource: requests@artres.com (für Nordamerika).', '', $html);
         }
 
         $parts['body'] = $this->markCombiningCharacters($html);
