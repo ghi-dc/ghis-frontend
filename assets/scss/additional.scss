@@ -364,6 +364,7 @@ main.volume, main.section, main.introduction {
 
     h1 {
         text-transform: uppercase;
+        overflow-wrap: hyphenate; /* not supported in all browsers, https://github.com/w3c/csswg-drafts/issues/616#issuecomment-6501867854, should resolve issue on https://germanhistory-intersections.org/de/deutschsein/ghis:chapter-34 */
     }
 
     h2 {
